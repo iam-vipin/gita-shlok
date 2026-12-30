@@ -4,8 +4,8 @@ A tiny Python script that posts a batch of 5 shlokas from the Shrimad Bhagavad G
 
 <!-- GITA_STATE
 chapter=11
-verse=26
-day=229
+verse=31
+day=230
 -->
 
 ## How it works
